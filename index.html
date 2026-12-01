@@ -124,6 +124,30 @@
   .proj:hover .status{opacity:0}
   .status{transition:opacity .3s}
 
+  /* download */
+  .dl{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border-radius:28px;border:1px solid var(--line2);overflow:hidden;background:radial-gradient(700px 320px at 0% 0%,rgba(16,124,65,.22),transparent 65%),radial-gradient(600px 300px at 100% 100%,rgba(99,102,241,.18),transparent 65%),var(--bg2)}
+  .dl-main{padding:44px 44px 40px}
+  .dl-badge{display:inline-flex;align-items:center;gap:10px}
+  .xl{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#21a366,#107c41);color:#fff;font-family:"Space Grotesk";font-weight:800;font-size:26px;box-shadow:0 14px 40px -12px rgba(33,163,102,.7)}
+  .dl h3{font-size:clamp(28px,3.2vw,40px);margin:22px 0 10px}
+  .dl-main>p{color:var(--muted);font-size:16px;max-width:560px}
+  .dl-meta{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0 28px;font-size:13px;color:var(--muted)}
+  .dl-meta span{display:flex;align-items:center;gap:7px}
+  .dl-meta b{color:var(--text);font-weight:600}
+  .dl-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn-xl{background:linear-gradient(135deg,#21a366,#107c41);color:#fff}
+  .btn-xl:hover{transform:translateY(-2px);box-shadow:0 12px 40px -10px rgba(33,163,102,.8)}
+  .dl-note{margin-top:18px;font-size:13px;color:var(--dim);max-width:560px}
+  .dl-side{padding:40px;border-left:1px solid var(--line);background:rgba(255,255,255,.015)}
+  .dl-side h4{font-family:"JetBrains Mono";font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:16px}
+  .feat{list-style:none;display:grid;gap:11px}
+  .feat li{display:flex;gap:12px;font-size:14.5px;color:var(--muted)}
+  .feat li i{font-style:normal;flex:none;width:22px}
+  .feat li b{color:var(--text);font-weight:600}
+  .steps{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);display:grid;gap:6px}
+  .steps span{font-family:"JetBrains Mono";color:var(--green);margin-right:8px}
+  @media (max-width:960px){.dl{grid-template-columns:1fr}.dl-side{border-left:0;border-top:1px solid var(--line)}.dl-main,.dl-side{padding:30px 24px}}
+
   /* services */
   .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
   .svc{padding:30px 26px;border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));transition:.3s}
@@ -202,7 +226,7 @@
 <nav id="nav">
   <a href="#top" class="logo"><span class="logo-mark">N</span><span>niranjan<span class="grad">.</span>mulam</span></a>
   <div class="nav-links">
-    <a href="#work">Work</a><a href="#services">Services</a><a href="#journey">Journey</a><a href="#about">About</a>
+    <a href="#work">Work</a><a href="#download">Download</a><a href="#services">Services</a><a href="#journey">Journey</a><a href="#about">About</a>
   </div>
   <a href="#contact" class="btn btn-primary"><span>Let's automate</span> →</a>
 </nav>
@@ -288,6 +312,49 @@
         <p>A suite of Excel VBA, Power Query and Power Automate tools. The very first one erased 20 hours of manual work in a single project.</p>
         <div class="tags"><span class="tag">Excel VBA</span><span class="tag">Power Query</span><span class="tag">Power Automate</span></div>
       </a>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download">
+    <div class="sec-head">
+      <div class="reveal"><span class="eyebrow">Free download</span><h2>Try my <span class="grad">Excel add-in</span></h2></div>
+      <p class="reveal d1">A complete AI assistant inside Excel that I designed and built. It runs 100% on your computer, so your data never leaves your PC.</p>
+    </div>
+    <div class="dl reveal">
+      <div class="dl-main">
+        <div class="dl-badge"><span class="xl">X</span><span class="status live">Windows · Free</span></div>
+        <h3>Excel AI Assistant</h3>
+        <p>Turn hours of spreadsheet work into a few clicks: analysis, formulas from plain English, PivotTables, MIS reports, dashboards, data cleaning, bank and GST reconciliation, payroll, stock checks and more. A step-by-step SOP is built in for every tool.</p>
+        <div class="dl-meta">
+          <span>Version <b>0.9.18</b></span>
+          <span>Size <b>3.7 MB</b></span>
+          <span>Needs <b>Windows 10/11 · Excel 2013+</b></span>
+          <span>No admin rights · No internet</span>
+        </div>
+        <div class="dl-cta">
+          <a class="btn btn-xl" href="https://github.com/Niru22-web/ExcelAI-Assistant/releases/latest/download/ExcelAI-Assistant-Windows.zip">⬇ Download for Windows</a>
+          <a class="btn btn-ghost" href="https://github.com/Niru22-web/ExcelAI-Assistant" target="_blank" rel="noopener">View source ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Niru22-web/ExcelAI-Assistant/blob/main/docs/SOP.md" target="_blank" rel="noopener">How to use ↗</a>
+        </div>
+        <p class="dl-note">Unzip, close Excel, double-click the .msi and open Excel: a new <b>Excel AI</b> tab appears. If Windows shows "Windows protected your PC", click <b>More info → Run anyway</b> (the installer is self-signed).</p>
+      </div>
+      <div class="dl-side">
+        <h4>// what's inside</h4>
+        <ul class="feat">
+          <li><i>📊</i><span><b>Analyze &amp; build</b>: profiling, insights, PivotTables, MIS reports, dashboards</span></li>
+          <li><i>🧮</i><span><b>Formula assistant</b>: write formulas in plain English, explain and fix existing ones</span></li>
+          <li><i>🔁</i><span><b>Reconcile</b>: two sheets or files, bank statements, GSTR-2B, 3+ sources</span></li>
+          <li><i>🧹</i><span><b>Clean &amp; shape</b>: cleaning, lookup, filter, split, text extraction, formatting</span></li>
+          <li><i>💼</i><span><b>Finance tools</b>: aging, budget vs actual, payroll, stock check, PDF import</span></li>
+          <li><i>🛡️</i><span><b>Audit trail</b> of every edit, and an <b>offline AI chat</b> (optional local model)</span></li>
+        </ul>
+        <div class="steps">
+          <div><span>01</span>Download and unzip</div>
+          <div><span>02</span>Close Excel, run the .msi</div>
+          <div><span>03</span>Open Excel → Excel AI tab → SOP</div>
+        </div>
+      </div>
     </div>
   </section>
 
